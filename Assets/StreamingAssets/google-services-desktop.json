@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "769150424996",
+    "firebase_url": "https://magic-joyride-default-rtdb.firebaseio.com",
+    "project_id": "magic-joyride",
+    "storage_bucket": "magic-joyride.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:769150424996:android:aba7e31f109c80ecd1d331",
+        "android_client_info": {
+          "package_name": "com.phantomlanterngames.magicjoryide"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCd5k403sISyONHoHLputy3MB9fL9iirQY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
